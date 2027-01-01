@@ -1,24 +1,25 @@
-```html
 <div align="center">
 
+  <img width="100%" src="./assets/anime-banner.jpg"/>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:292929&height=180&section=header&text=reqtv&fontSize=65&fontColor=ffffff&animation=fadeIn"/>
+  <br><br>
+
+  <h3>My skills include</h3>
 
 
-
-
-
-  <img src="https://skillicons.dev/icons?i=rust,sqlite,lua,php,java,cs,cpp,css,html&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=rust,lua,php,java,cs,cpp,css,html&theme=dark"/>
 
   <br>
 
-  <img src="https://img.shields.io/badge/Pawn-333333?style=for-the-badge&logoColor=white"/>
 
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+
+
+  <img src="https://img.shields.io/badge/Pawn%20%2F%20SA--MP-333333?style=flat-square&logoColor=white"/>
+
+  <br><br>
 
 
   <img src="https://skillicons.dev/icons?i=git,vscode,nodejs,react&theme=dark"/>
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:292929,100:000000&height=120&section=footer"/>
-
 </div>
-```
